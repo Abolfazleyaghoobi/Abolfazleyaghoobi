@@ -55,15 +55,15 @@ const abolfazl = {
 
 ---
 
-# 🌌 DEVELOPER JOURNEY
+<div align="center">
 
-![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:00D4FF,50:164E9A,100:050816&height=120&section=header&text=CODE%20IS%20MY%20PASSION&fontSize=25&fontColor=ffffff&animation=twinkling)
+<img
+  src="https://upload.wikimedia.org/wikipedia/commons/f/fd/Winter_snow_animation.gif"
+  width="600"
+  alt="Falling Snow Animation"
+/>
 
-- 🚀 Keep Building
-- ⚡ Keep Learning
-- 💙 Never Stop Exploring
-
----
+</div>
 
 # 🤝 CONNECT WITH ME
 
