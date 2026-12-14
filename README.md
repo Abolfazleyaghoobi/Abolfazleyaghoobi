@@ -43,9 +43,6 @@ const abolfazl = {
 
 ---
 
-# 🚀 CONTRIBUTION ACTIVITY
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Abolfazleyaghoobi&bg_color=0d1117&color=00d4ff&line=0077ff&point=ffffff&area=true&hide_border=true)
 
 ---
 
