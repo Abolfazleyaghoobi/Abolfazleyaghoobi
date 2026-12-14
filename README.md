@@ -1,77 +1,82 @@
+ <div align="center">
 
-<!--
-  GitHub Profile README
-  Owner: Abolfazleyaghoobi
--->
+# Hey, I'm Abolfazl 👋
 
-<h1 align="center">Hey, I'm Abolfazl 👋</h1>
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&height=50&lines=Backend+Developer;Node.js+%7C+TypeScript+%7C+JavaScript;Building+Reliable+Backend+Applications;Always+Learning+New+Things)](https://git.io/typing-svg)
 
-<h3 align="center">
-  JavaScript / TypeScript Developer
-</h3>
+**Backend Developer | JavaScript & TypeScript**
 
-<p align="center">
-  Backend-focused developer building web applications and exploring the JavaScript ecosystem.
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Abolfazleyaghoobi-181717?style=for-the-badge&logo=github)](https://github.com/Abolfazleyaghoobi)
+[![Telegram](https://img.shields.io/badge/Telegram-ClickUniversity-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ClickUniversity)
 
-<p align="center">
-  <a href="https://github.com/Abolfazleyaghoobi">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://t.me/ClickUniversity">Telegram</a>
-</p>
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 💻 I enjoy building applications with JavaScript and TypeScript.
-- ⚙️ Interested in backend development and server-side architecture.
-- ⚛️ I also enjoy working with React and modern frontend technologies.
-- 🧩 I love solving problems and designing algorithms.
-- 📚 Always learning, experimenting, and improving my development skills.
-- 🚀 Interested in building practical projects and understanding how things work under the hood.
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-`JavaScript` · `TypeScript` · `HTML` · `CSS`
-
-**Frontend**
-
-`React` · `Next.js`
-
-**Backend**
-
-`Node.js` · `Express.js` · `NestJS`
-
-**Database & ORM**
-
-`MySQL` · `TypeORM`
-
-**Tools & Environment**
-
-`Git` · `GitHub` · `Docker` · `Linux`
-
-## 📂 Selected Projects
-
-- [article_backend](https://github.com/Abolfazleyaghoobi/article_backend)
-- [Guide-clickBackend](https://github.com/Abolfazleyaghoobi/Guide-clickBackend)
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/Abolfazleyaghoobi">
-    GitHub
-  </a>
-  &nbsp; • &nbsp;
-  <a href="https://t.me/ClickUniversity">
-    Telegram — ClickUniversity
-  </a>
-</p>
+- 💻 Backend Developer focused on Node.js and TypeScript.
+- 🚀 Interested in building scalable and reliable backend applications.
+- 🛠️ Working with REST APIs, databases and server-side technologies.
+- 🐳 Exploring Docker and DevOps.
+- 📚 Always learning and improving my development skills.
 
 ---
 
-<p align="center">
-  <i>Keep learning. Keep building. Keep improving.</i>
-</p>
+## ⚡ Tech Stack
+
+### Languages
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+### Backend
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+
+### Database
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+### Tools & Technologies
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Abolfazleyaghoobi&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abolfazleyaghoobi&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Abolfazleyaghoobi)
+
+[![Telegram](https://img.shields.io/badge/Telegram-ClickUniversity-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/ClickUniversity)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💙 Thanks for visiting my profile!
+
+*Keep Learning. Keep Building. Keep Growing.*
+
+</div>
