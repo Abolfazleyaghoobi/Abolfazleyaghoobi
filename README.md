@@ -27,7 +27,7 @@ const abolfazl = {
 
 # ⚡ TECH STACK
 
-![My Skills](https://skillicons.dev/icons?i=js,ts,nodejs,express,react,nextjs,html,css,mysql,redis,docker,git,github,linux,nginx&theme=dark)
+![My Skills](https://skillicons.dev/icons?i=js,ts,nodejs,express,react,html,css,mysql,docker,git,github,linux&theme=dark)
 
 ---
 
