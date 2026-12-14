@@ -1,82 +1,168 @@
- <div align="center">
+&#x20;\<div align="center">
 
-# Hey, I'm Abolfazl 👋
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:102A56,70:164E9A,100:00D4FF&height=220&section=header&text=ABOLFAZL&fontSize=65&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=BACKEND%20DEVELOPER%20%7C%20CODE%20%7C%20BUILD%20%7C%20REPEAT&descSize=15&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:050816,35:102A56,70:164E9A,100:00D4FF\&height=220\&section=header\&text=ABOLFAZL\&fontSize=65\&fontColor=ffffff\&fontAlignY=38\&animation=twinkling\&desc=BACKEND%20DEVELOPER%20%7C%20CODE%20%7C%20BUILD%20%7C%20REPEAT\&descSize=15\&descAlignY=60)" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&height=50&lines=Backend+Developer;Node.js+%7C+TypeScript+%7C+JavaScript;Building+Reliable+Backend+Applications;Always+Learning+New+Things)](https://git.io/typing-svg)
+\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2500&pause=700&color=00D4FF&center=true&vCenter=true&width=850&height=65&lines=Hey%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=23\&duration=2500\&pause=700\&color=00D4FF\&center=true\&vCenter=true\&width=850\&height=65\&lines=Hey%2C+I)'m+Abolfazl+%F0%9F%91%8B;Backend+Developer+%F0%9F%9A%80;Node.js+%7C+TypeScript+%7C+JavaScript;Building+Powerful+Backend+Systems;Turning+Ideas+Into+Real+Projects;Always+Learning+%E2%9A%A1" alt="Typing SVG" />
+\</a>
 
-**Backend Developer | JavaScript & TypeScript**
+\<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Abolfazleyaghoobi-181717?style=for-the-badge&logo=github)](https://github.com/Abolfazleyaghoobi)
-[![Telegram](https://img.shields.io/badge/Telegram-ClickUniversity-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ClickUniversity)
+\<img src="[https://komarev.com/ghpvc/?username=Abolfazleyaghoobi&label=PROFILE+VISITORS&color=00d4ff&style=for-the-badge](https://komarev.com/ghpvc/?username=Abolfazleyaghoobi\&label=PROFILE+VISITORS\&color=00d4ff\&style=for-the-badge)" />
 
-</div>
+\<br/>\<br/>
 
----
+\<a href="[https://github.com/Abolfazleyaghoobi](https://github.com/Abolfazleyaghoobi)">
+\<img src="[https://img.shields.io/badge/GitHub-Follow-0d1117?style=for-the-badge&logo=github&logoColor=00d4ff](https://img.shields.io/badge/GitHub-Follow-0d1117?style=for-the-badge\&logo=github\&logoColor=00d4ff)" />
+\</a>
+\<a href="[https://t.me/h0meCode](https://t.me/h0meCode)">
+\<img src="[https://img.shields.io/badge/Telegram-Join%20My%20Channel-0088CC?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-Join%20My%20Channel-0088CC?style=for-the-badge\&logo=telegram\&logoColor=white)" />
+\</a>
 
-## 👨‍💻 About Me
-
-- 💻 Backend Developer focused on Node.js and TypeScript.
-- 🚀 Interested in building scalable and reliable backend applications.
-- 🛠️ Working with REST APIs, databases and server-side technologies.
-- 🐳 Exploring Docker and DevOps.
-- 📚 Always learning and improving my development skills.
-
----
-
-## ⚡ Tech Stack
-
-### Languages
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-### Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-
-### Database
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-### Tools & Technologies
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+\</div>
 
 ---
 
-## 📊 GitHub Statistics
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:102A56,100:00D4FF&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:102A56,100:00D4FF\&height=3\&section=header)" width="100%" />
 
-<div align="center">
+## 👨‍💻 ABOUT ME
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Abolfazleyaghoobi&show_icons=true&theme=tokyonight&hide_border=true" />
+```typescript
+const abolfazl = {
+  role: "Backend Developer",
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abolfazleyaghoobi&layout=compact&theme=tokyonight&hide_border=true" />
+  languages: [
+    "JavaScript",
+    "TypeScript"
+  ],
 
-</div>
+  backend: [
+    "Node.js",
+    "Express.js",
+    "Socket.IO"
+  ],
+
+  databases: [
+    "MySQL",
+    "Redis"
+  ],
+
+  tools: [
+    "Docker",
+    "Git",
+    "Linux"
+  ],
+
+  currentlyLearning: [
+    "Backend Architecture",
+    "DevOps",
+    "System Design"
+  ],
+
+  motto: "Build. Learn. Improve. Repeat."
+};
+```
 
 ---
 
-## 🤝 Connect With Me
+## ⚡ TECH STACK
 
-<div align="center">
+\<div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Abolfazleyaghoobi)
+\<img src="[https://skillicons.dev/icons?i=js,ts,nodejs,express,react,nextjs,html,css&theme=dark](https://skillicons.dev/icons?i=js,ts,nodejs,express,react,nextjs,html,css\&theme=dark)" />
 
-[![Telegram](https://img.shields.io/badge/Telegram-ClickUniversity-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/ClickUniversity)
+\<br/>\<br/>
 
-</div>
+\<img src="[https://skillicons.dev/icons?i=mysql,redis,docker,git,github,linux,nginx,vscode&theme=dark](https://skillicons.dev/icons?i=mysql,redis,docker,git,github,linux,nginx,vscode\&theme=dark)" />
+
+\</div>
 
 ---
 
-<div align="center">
+## 🚀 GITHUB ANALYTICS
 
-### 💙 Thanks for visiting my profile!
+\<div align="center">
 
-*Keep Learning. Keep Building. Keep Growing.*
+\<img width="100%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abolfazleyaghoobi&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abolfazleyaghoobi\&theme=tokyonight)" />
 
-</div>
+\<br/>
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Abolfazleyaghoobi&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Abolfazleyaghoobi\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&rank_icon=github)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Abolfazleyaghoobi&layout=compact&theme=tokyonight&hide_border=true&langs_count=10](https://github-readme-stats.vercel.app/api/top-langs/?username=Abolfazleyaghoobi\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=10)" />
+
+\<br/>\<br/>
+
+\<img width="85%" src="[https://streak-stats.demolab.com?user=Abolfazleyaghoobi&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF](https://streak-stats.demolab.com?user=Abolfazleyaghoobi\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00D4FF\&fire=00D4FF\&currStreakLabel=00D4FF)" />
+
+\</div>
+
+---
+
+## 🏆 GITHUB CONTRIBUTIONS
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Abolfazleyaghoobi&bg_color=0d1117&color=00d4ff&line=0077ff&point=ffffff&area=true&hide_border=true&custom_title=MY%20CONTRIBUTION%20ACTIVITY](https://github-readme-activity-graph.vercel.app/graph?username=Abolfazleyaghoobi\&bg_color=0d1117\&color=00d4ff\&line=0077ff\&point=ffffff\&area=true\&hide_border=true\&custom_title=MY%20CONTRIBUTION%20ACTIVITY)" />
+
+\<br/>\<br/>
+
+\<img width="95%" src="[https://github-profiles-insights.vercel.app/api/contrib-3d?username=Abolfazleyaghoobi&style=night-rainbow&animate=true](https://github-profiles-insights.vercel.app/api/contrib-3d?username=Abolfazleyaghoobi\&style=night-rainbow\&animate=true)" />
+
+\</div>
+
+---
+
+## 🐍 CONTRIBUTION SNAKE
+
+\<div align="center">
+
+\<img width="100%" src="./output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+
+\</div>
+
+---
+
+## 🌌 MY DEVELOPER JOURNEY
+
+\<div align="center">
+
+\<img src="[https://capsule-render.vercel.app/api?type=rounded&color=0:00D4FF,50:164E9A,100:050816&height=100&section=header&text=CODE%20IS%20MY%20PASSION&fontSize=25&fontColor=ffffff&animation=fadeIn](https://capsule-render.vercel.app/api?type=rounded\&color=0:00D4FF,50:164E9A,100:050816\&height=100\&section=header\&text=CODE%20IS%20MY%20PASSION\&fontSize=25\&fontColor=ffffff\&animation=fadeIn)" width="100%" />
+
+\<br/>
+
+### 🚀 Keep Building
+
+### ⚡ Keep Learning
+
+### 💙 Never Stop Exploring
+
+\</div>
+
+---
+
+## 🤝 CONNECT WITH ME
+
+\<div align="center">
+
+\<a href="[https://github.com/Abolfazleyaghoobi](https://github.com/Abolfazleyaghoobi)">
+\<img src="[https://img.shields.io/badge/GitHub-Abolfazleyaghoobi-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Abolfazleyaghoobi-181717?style=for-the-badge\&logo=github)" />
+\</a>
+
+\<br/>\<br/>
+
+\<a href="[https://t.me/h0meCode](https://t.me/h0meCode)"> \<img src="[https://img.shields.io/badge/TELEGRAM-JOIN%20MY%20CHANNEL-0088CC?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/TELEGRAM-JOIN%20MY%20CHANNEL-0088CC?style=for-the-badge\&logo=telegram\&logoColor=white)" /> \</a>
+
+\<br/>
+
+\<a href="[https://t.me/h0meCode](https://t.me/h0meCode)"> \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:164E9A,100:00D4FF&height=150&section=footer&text=JOIN%20MY%20TELEGRAM%20CHANNEL&fontSize=24&fontColor=ffffff&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:050816,50:164E9A,100:00D4FF\&height=150\&section=footer\&text=JOIN%20MY%20TELEGRAM%20CHANNEL\&fontSize=24\&fontColor=ffffff\&animation=twinkling)" width="100%" /> \</a>
+
+\</div>
+
+\<div align="center">
+
+**Thanks for visiting my profile! 💙**
+
+⭐ If you like my work, consider following me!
+
+\</div>
